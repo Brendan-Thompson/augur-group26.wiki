@@ -9,11 +9,6 @@ Our team goal is to modify the augur project to add additional functionality and
 ## Additional Functionality:
 ### ERD for additional use cases: 
 
-### Use case 1 : 
-Our first use case to implement was 
-### Use case 2 : 
-Our second use case 
-
 ## Design Documentation:
 
 ## Contributors:
