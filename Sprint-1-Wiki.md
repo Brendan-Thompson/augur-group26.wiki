@@ -6,11 +6,9 @@ Our team goal is to modify the augur project to add additional functionality and
 ## Project Link: 
 [http://ec2-18-219-137-121.us-east-2.compute.amazonaws.com:3333/](http://ec2-18-219-137-121.us-east-2.compute.amazonaws.com:3333/)
 
-## Additional Functionality:
-### ERD for additional use cases: 
 
 ## Design Documentation:
-
+[design-documentation.md](https://github.com/Brendan-Thompson/augur-group26/blob/master/design-documentation.md)
 ## Contributors:
 * Edward "Jay" Toebben 
 * Geleck Wangyal
